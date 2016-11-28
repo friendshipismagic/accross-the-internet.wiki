@@ -12,8 +12,18 @@ How to protect our identity?
  + Multiplayer action design? Multiplayer only? One vs. one only?
  + Discovery bar? With feedback
 
+
+### Claims 
+
 | Claim 1 | Claim 2 | Claim 3 |
 | --- | --- | --- |
 | Protect the password | Monetise the identity | Awareness of digital footprints |
 |  |  |  |
 
+ + What's happening when we register to a website ?
+ + How to generate a secure password ?
+ + How to remember or securely store a secure password ?
+ + How to chose a good password manager ?
+ + How do we give / share an identity ? (localisation, search cookies, trusted network)
+ + How to be aware of the information we share ?
+ + How to be aware of the diffusion radius of our information ?
