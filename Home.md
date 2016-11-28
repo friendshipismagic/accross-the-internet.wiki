@@ -27,3 +27,7 @@ How to protect our identity?
  + How do we give / share an identity ? (localisation, search cookies, trusted network)
  + How to be aware of the information we share ?
  + How to be aware of the diffusion radius of our information ?
+
+
+#### The use of smartphone:
+Allowed outside of class: https://www.service-public.fr/particuliers/vosdroits/F21316
