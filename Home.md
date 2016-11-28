@@ -15,9 +15,9 @@ How to protect our identity?
 
 ### Claims 
 
-| Claim 1 | Claim 2 | Claim 3 |
-| --- | --- | --- |
-| Protect the password | Monetise the identity | Awareness of digital footprints |
+| Claim 1 | Claim 2 | Claim 3 | Claim 4 |
+| --- | --- | --- | --- |
+| Protect the password |  Awareness of digital footprints | Monetise the identity | Digital friends |
 |  |  |  |
 
  + What's happening when we register to a website ?
@@ -31,3 +31,7 @@ How to protect our identity?
 
 #### The use of smartphone:
 Allowed outside of class: https://www.service-public.fr/particuliers/vosdroits/F21316
+
+## State of the art:
+ + The Swindle (game)
+ + Papers please (game)
