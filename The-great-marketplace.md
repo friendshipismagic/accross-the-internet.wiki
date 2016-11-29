@@ -12,7 +12,7 @@ The great marketplace is a game about the monetisation of identity. It is a boar
  - A printed copy of the rules
 
 ### Preparation
-At the beginning of the game, every player draws 4 "objective cards" (the number can vary, depending on how many persons are playing). Here is a non-exclusive list:
+At the beginning of the game, every player starts with 300$ and 20 identity points.They each draw 4 "objective cards" (the number can vary, depending on how many persons are playing). Here is a non-exclusive list:
 
  - Buy a product (in one of the following category : video game, electronics, general)
  - Publish/comment a post (write on your social account that you're going to Miami, post about your new kitten, etc.)
