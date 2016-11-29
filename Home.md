@@ -35,5 +35,7 @@ We chose to develop claim 3 in our game : _**raise awareness about the value of 
 
 ## State of the art
 
- + The Swindle (game)
- + Papers please (game)
+ + [The Swindle (game)](https://www.youtube.com/watch?v=s3yVfSa86s8&list=PL4D232HeetQOKUJgHginCNXoyBZaZnkgk)
+ + [Papers please (game)](https://www.youtube.com/watch?v=5BCPESPSsXk&list=PLIhNUXJ4tecczqOyP-O1RkJ6ZpMrPygYk)
+ + Monopoly / [The Landlord's Game](https://en.wikipedia.org/wiki/The_Landlord's_Game)
+ + [Make More!](https://play.google.com/store/apps/details?id=com.fingersoft.makemore&hl=en)
