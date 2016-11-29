@@ -1,11 +1,13 @@
 # Introduction
 
-The great marketplace is a game about monetization of identity. It is a plate-based game where the player is some random people who needs to go to the internet. At the beginning of the game, each player has to get 4 objectives (the amount can vary, depending on the number of players) that can be of the following categories:
+The great marketplace is a game about the monetisation of identity. It is a board game where the player is some random person who needs to go on the internet. 
 
- - Buy a product (like: buy a game, buy a hoven, buy a new computer, etc.)
- - publish/comment a post (like: write on your social account that you're going to Miami, post about your new kitten, etc.)
+At the beginning of the game, every player draws 4 "objective cards" (the number can vary, depending on how many persons are playing). Here is a non-exclusive list:
 
-His goal is to achieve them first. The plate is a monopoly-like plate with boxes having a property where the properties can be:
+ - Buy a product (in one of the following category : video game, electronics, general)
+ - Publish/comment a post (write on your social account that you're going to Miami, post about your new kitten, etc.)
+
+The goal is to complete all your objective cards first. The board is a monopoly-like board with boxes having a property where the properties can be:
 
  - Merchant website, where they can buy products.
  - Social networks, where they can publish and comment posts.
