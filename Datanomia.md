@@ -21,5 +21,12 @@ The player starts the game and chooses to begin to play in France. The game firs
 
 Then the player is given an initial budget and control percentage, and the earth network is shown, with France, and the company which provoqued the scandal. The company is placed so that the player have to rotate the earth to trigger it. 
 
-By tapping it, he can address the scandal and choose a policy.  
+By tapping it, he can address the scandal and choose a policy.
 
+It unlocks the Action button, which enables the player to:
++ Create a new ads campaign which deals with the subject of his or her choice
+    + Cookies
+    + Spamming/Phishing
+    + CNIL
+    + Promote a law to politician.
+    + Promote a quality label to companies and users.  
