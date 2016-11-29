@@ -4,7 +4,7 @@
 
 How to protect our identity?
 
-## Ideas
+## First brainstorm
 
  + Dual player CTF. Goal is to capture the whole identity of the other player, and protect our identity from being captured.
  + Disguise: Ally and enemy.
@@ -13,29 +13,25 @@ How to protect our identity?
  + Multiplayer action design? Multiplayer only? One vs. one only?
  + Discovery bar? With feedback
 
-
-## Claims 
-
-| Claim 1 | Claim 2 | Claim 3 | Claim 4 |
-| --- | --- | --- | --- |
-| Protect the password |  Awareness of digital footprints | Monetize the identity | Digital friends |
-|  |  |  |
-
- + What's happening when we register to a website ?
- + How to generate a secure password ?
- + How to remember or securely store a secure password ?
- + How to choose a good password manager ?
- + How do we give / share an identity ? (localisation, search cookies, trusted network)
- + How to be aware of the information we share ?
- + How to be aware of the diffusion radius of our information ?
-
-## Chosen claims
-
-Claims 1 and 2 will be developed in the game simultaneously. The main idea is to make the player aware of handling his passwords and being careful about the digital footprints he leaves.
-
 ## The use of smartphone:
 
 Allowed outside of class: https://www.service-public.fr/particuliers/vosdroits/F21316
+
+## Claims 
+
+| Claim 1: Protect the password| Claim 2: Awareness of digital footprints | Claim 3: Monetize the identity | Claim 4: Digital friends |
+| --- | --- | --- | --- |
+| How to generate a secure password ? | What's happening when we register to a website ?  | What's happening when we register to a website ?  | How to be aware of the diffusion radius of our information ? |
+| How to remember or securely store a secure password ? | How do we give / share an identity ? (localisation, search cookies, trusted network) | Who keeps our data ? | How do we manage our circle of friends ?|
+| How to choose a good password manager ? | How to be aware of the information we share ? | How is our personal info used ? | | |
+|  |  | How much are they worth ? | |
+
+## Chosen claim
+
+We chose to develop claim 3 in our game : _**raise awareness about the value of personal information**_. The main idea is to make the player aware of handling his passwords and being careful about the digital footprints he leaves.
+ + [Game 1 : Data Farmer](https://github.com/friendshipismagic/accross-the-internet/wiki/Data-Farmer)
+ + [Game 2 : Datanomia](https://github.com/friendshipismagic/accross-the-internet/wiki/Datanomia)
+ + [Game 3 : The Great Marketplace](https://github.com/friendshipismagic/accross-the-internet/wiki/The-great-marketplace)
 
 ## State of the art
 
