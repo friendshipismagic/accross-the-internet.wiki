@@ -18,13 +18,11 @@ The player can invest in different elements (which have many impacts on these va
   + --> increase the rate of new clients
   + --> increase the public image of the corporation
  + Buy data to other corporations 
-  + --> increase the amount of data
+  + --> increase the amount of data (instant burst)
  + Increase the amount of data you have about each client
-  + --> increase the amount of data
-  + --> lowers the rate of new clients
+  + --> increase the amount of data (rate)
 
 ---
 
  + The income is computed based on the number of clients and the image of the corporation (<=> advertisement)
- + The more data you have, the faster new products will be released
- + Increasing the amount of data will lower the public image of the corporation
+ + The more data you have, the more successful your new products will be (which will cause a temporary increase in the number of clients / sales)
