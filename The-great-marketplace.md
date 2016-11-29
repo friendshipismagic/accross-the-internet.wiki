@@ -32,3 +32,5 @@ Player A chooses a pawn color, as for B. They place it in the box named 'Begin h
 Taking an action always costs identity points AND dollars.
 
 Then it's the turn of player B, etc. when the starting point is reached (or hovered), a specific amount of money is given to the player (the amount is written on the box). The first one to achieve all of its objectives win.
+
+Finally, there can be boxes with no identity point cost. However, they should be very expensive.
