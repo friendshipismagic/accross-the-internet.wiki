@@ -2,22 +2,34 @@
 
 The great marketplace is a game about the monetisation of identity. It is a board game where the player is some random person who needs to go on the internet. 
 
-## Beginning
+### What's in the box ?
+
+ - A Board
+ - 1 Deck of merchant cards
+ - 1 Deck of social networks cards
+ - 1 Deck of objective cards
+ - 6 coloured tokens
+ - A printed copy of the rules
+
+### Preparation
 At the beginning of the game, every player draws 4 "objective cards" (the number can vary, depending on how many persons are playing). Here is a non-exclusive list:
 
  - Buy a product (in one of the following category : video game, electronics, general)
  - Publish/comment a post (write on your social account that you're going to Miami, post about your new kitten, etc.)
 
-## Goal
-The goal is to complete all of your objective cards first. The board is a monopoly-like board with boxes that represents websites and can be of three different kinds:
+### Goal
+The goal is to complete all of your objective cards first, but to have the most identity points left.
+When someone finishes all his objectives, the game ends and every player sums up the identity points given by the objective cards and the ones he has left. The one with the most points wins.
 
+### Concept
+The board is a monopoly-like board with boxes that represents websites and can be of three different kinds:
  - Merchant website, where the players can buy products.
  - Social networks, where the players can publish and comment posts.
  - Search engine, that can be used to move immediately to a website of their choice.
 
 There is one deck of cards for each kind of website. Each card represents an action that can either be good or bad. When a player lands on a website, he can either choose to take an action or not (meaning he has the choice to draw a card or not). But if he draws a card, he must perform the action.
 
-## Currencies
+### Currencies
 There are two currencies: the real currency (like dollars, euros, etc.) and the identity points (part of your identity). Each time you pass over or land on the starting boxe, you receive $100, but your identity points remain the same.
 
 # Typical use
