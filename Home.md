@@ -39,3 +39,7 @@ We chose to develop claim 3 in our game : _**raise awareness about the value of 
  + [Papers please (game)](https://www.youtube.com/watch?v=5BCPESPSsXk&list=PLIhNUXJ4tecczqOyP-O1RkJ6ZpMrPygYk)
  + Monopoly / [The Landlord's Game](https://en.wikipedia.org/wiki/The_Landlord's_Game)
  + [Make More!](https://play.google.com/store/apps/details?id=com.fingersoft.makemore&hl=en)
+
+## Chosen game 
+
+[The Great Marketplace](https://github.com/friendshipismagic/accross-the-internet/wiki/The-great-marketplace)
