@@ -1,14 +1,14 @@
 # Introduction
 
-Datanomia is a mobile game simulating the realtime propagation of personnal data across big compagnies over the world.
+Datanomia is a mobile game simulating the realtime propagation of personnal data across big compagnies all around the world.
 
-So as to win the maximum number of points, the player have to make decision on how to protect personnal information. Meanwhile, the game will try to make the big companies take decision to have the strangehold on people's data. To simplify, the player is either the CNIL or a user of webservices.
+In order to win the most points, the player has to make decisions on how to protect his personal information. Meanwhile, the game will prompt the big companies to make decisions to have the stranglehold on people's data. We'll assume in this simplified scenario that the player is either the CNIL or a user of webservices.
 
 # Points to explore
 
 + Customization of the beginning of the game (where do you start action ?)
 + Multiple branch discoveries and improvement.
-+ Financial aid (improvement points accumulation) by tapping some events.
++ Financial aid (improvement points accumulation) by touching some events.
 + Zoomed earth network that the player can rotate (add some stress).  
     + The network embodies marketing relation between firms
 + Dynamic laws and deals between companies
@@ -19,14 +19,14 @@ So as to win the maximum number of points, the player have to make decision on h
 
 The player starts the game and chooses to begin to play in France. The game first shows him what matters most in the game through scandal in newspapers.
 
-Then the player is given an initial budget and control percentage, and the earth network is shown, with France, and the company which provoqued the scandal. The company is placed so that the player have to rotate the earth to trigger it. 
+Then the player is given an initial budget and control percentage, and the earth network is shown, with France, and the company which caused the scandal. The company is placed so that the player has to rotate the earth to trigger it. 
 
-By tapping it, he can address the scandal and choose a policy.
+By touching it, he can address the scandal and choose a policy.
 
-It unlocks the Action button, which enables the player to:
-+ Create a new ads campaign which deals with the subject of his or her choice
+It unlocks the Action button, which allows the player to:
++ Create a new advertisement campaign which deals with the subject of his or her choice
     + Cookies
     + Spamming/Phishing
     + CNIL
-    + Promote a law to politician.
-    + Promote a quality label to companies and users.  
+    + Promoting a law to politician.
+    + Promoting a quality label to companies and users.  
