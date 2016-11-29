@@ -18,7 +18,7 @@ The goal is to complete all of your objective cards first. The board is a monopo
 There is one deck of cards for each kind of website. Each card represents an action that can either be good or bad. When a player lands on a website, he can either choose to take an action or not (meaning he has the choice to draw a card or not). But if he draws a card, he must perform the action.
 
 ## Currencies
-There are two currencies: the real currency (like dollars, euros, etc.) and the identity points (part of your identity). Each time you pass over or land on the starting boxe, you receive $100, but your identity points remains the same.
+There are two currencies: the real currency (like dollars, euros, etc.) and the identity points (part of your identity). Each time you pass over or land on the starting boxe, you receive $100, but your identity points remain the same.
 
 # Typical use
 
@@ -30,16 +30,14 @@ Players A and B each choose a token. They place it on the starting box. Player A
 
 When a player lands on a website
 
- - He just arrived on a Merchant website, if the product he's looking for is not in this website (for instance he's on a cooking merchant website, and he wants a computer) or if he just doesn't want to, he can pass the turn to player B. But if he is interested in the products proposed, he will find a list of the items with their prices on the square of the website.
+ - If it's a Merchant website, if the product he's looking for is not in this website (for instance he's on a cooking merchant website, and he wants a computer) or if he just doesn't want to, he can pass the turn to player B. But if he is interested in the products proposed, he will find the price on the square of the website. He then draws a card, and whether it is a good card ("Oh, the price just dropped you get a 20% discount!") or a bad one ("Oops sorry, this was a scam! Your personal information was stolen! Please pay 3 identity points") he has to comply.
 
-On the box is written the price of the products, if he wants to buy one he must take an action. From that part he can either get a nice card (like "Oh, the price just falls you get a 20% discount!") or a bad one (like "Oops, it seems this is a scam! Your data have been taken! Please pay 3 identity points to the scammer"). He musts perform this action (buying the product or paying the scammer for instance).
+ - If it's a social network website, if he needs to post/comment, he draws a card. As for the merchant website, he can either draw a good card ("Good job, your comment have been starred by 20K people!") or a bad one ("Your account have been hacked, please pay 6 identity points and $10. Give these identity points to a player of your choice").
 
- - He just arrived on a social network. If he wants to post/comment, he takes an action. As for the merchant website, he can either have a good card ("Good job, your comment have been starred by 20K people!") or a bad one ("Your account have been hacked, please pay 6 identity points and $10. Give these identity points to a player of your choice").
-
- - He just arrived on a search engine. He can pass the turn or choose to go to a specific box (mentioning it) by paying with identity points. He can then play directly on the new box.
+ - If it's a search engine. He can pass the turn or go to the "search zone" (meaning that at the beginning of the next round, instead of throwing the dice he will chose the website that he wants to visit) by paying an identity points fee.
 
 Taking an action always costs identity points AND dollars.
 
-Then it's the turn of player B, etc. when the starting point is reached (or hovered), a specific amount of money is given to the player (the amount is written on the box). The first one to achieve all of its objectives win.
+Then it's the turn of player B, etc. when the starting point is reached, the player receives money (the amount is written on the box). The first one to achieve all of his objective cards wins.
 
 Finally, there can be boxes with no identity point cost. However, they should be very expensive.
