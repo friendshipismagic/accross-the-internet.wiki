@@ -50,3 +50,4 @@ The original slides are here:
 
  - [PDF](https://github.com/friendshipismagic/accross-the-internet/blob/slides/slides.pdf?raw=true)
  - [PPTX](https://github.com/friendshipismagic/accross-the-internet/blob/slides/slides.pptx?raw=true)
+ - [Poster](https://github.com/friendshipismagic/accross-the-internet/raw/slides/poster.jpg)
