@@ -43,3 +43,10 @@ We chose to develop claim 3 in our game : _**raise awareness about the value of 
 ## Chosen game 
 
 [The Great Marketplace](https://github.com/friendshipismagic/accross-the-internet/wiki/The-great-marketplace)
+
+## Slides
+
+The original slides are here:
+
+ - [PDF](https://github.com/friendshipismagic/accross-the-internet/blob/slides/slides.pdf?raw=true)
+ - [PPTX](https://github.com/friendshipismagic/accross-the-internet/blob/slides/slides.pptx?raw=true)
